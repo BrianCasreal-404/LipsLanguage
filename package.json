@@ -1,0 +1,22 @@
+{
+  "name": "lips-language",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.12" },
+  "scripts": {
+    "setup": "node scripts/setup-model.mjs",
+    "dev": "vite --host localhost",
+    "build": "vite build",
+    "preview": "vite preview --host localhost",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "5.3.2",
+    "@mediapipe/tasks-vision": "0.10.32",
+    "onnxruntime-web": "1.30.0"
+  },
+  "devDependencies": {
+    "vite": "8.1.5"
+  }
+}
